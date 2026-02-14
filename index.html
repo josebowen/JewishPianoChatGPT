@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jewish-Ties Piano Composers (Born before 1930) — Solo Piano Index</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <div>
+        <h1>Jewish-Ties Piano Composers (Born before 1930)</h1>
+        <p class="sub">Solo piano only • searchable by country, composer, title, key, duration</p>
+      </div>
+      <nav class="topnav">
+        <a class="btn-link" href="bibliography.html">Bibliography & Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls card">
+      <div class="controls-grid">
+        <label>
+          Search
+          <input id="q" type="search" placeholder="Composer, work title, key, duration…" autocomplete="off" />
+        </label>
+
+        <label>
+          Country
+          <select id="country">
+            <option value="">All</option>
+          </select>
+        </label>
+
+        <label>
+          Jewish ties filter
+          <select id="ties">
+            <option value="">All</option>
+            <option value="heritage">Jewish heritage</option>
+            <option value="institutional">Jewish institutional/theme connection</option>
+          </select>
+        </label>
+
+        <label class="checkbox">
+          <input id="onlyWithScores" type="checkbox" />
+          Only entries with at least one verified solo-piano score link
+        </label>
+      </div>
+
+      <div class="meta">
+        <span id="count"></span>
+        <span id="err" class="err"></span>
+      </div>
+    </section>
+
+    <section id="results" class="results"></section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
