@@ -1,17 +1,14 @@
 function norm(s){ return (s||"").toString().toLowerCase(); }
-
 function safeGet(id){ return document.getElementById(id); }
 
 function hasVerifiedScores(c){
   return Array.isArray(c.works) && c.works.some(w => w && w.url);
 }
-
 function tiesBucket(c){
   const t = norm(c.jewish_ties);
   if(t.includes("non-jewish") || t.includes("institution") || t.includes("theme")) return "institutional";
   return "heritage";
 }
-
 function composerSearchBlob(c){
   const parts = [c.country,c.last,c.first,c.born,c.died,c.bio,c.jewish_ties,c.works_list];
   if(Array.isArray(c.works)){
@@ -74,7 +71,8 @@ function render(){
     for(const c of byCountry.get(ctry)){
       const div = document.createElement("div");
       div.className = "composer";
-      const name = `${c.last}, ${c.first} (${c.born ?? ""}–${c.died ?? ""})`.replace("()", "").replace("–)", ")");
+      const years = `${c.born ?? ""}–${c.died ?? ""}`.replace("–", "–");
+      const name = `${c.last}, ${c.first} (${years})`.replace("(–)", "").replace("( )","").replace("(–","(");
       const worksCount = Array.isArray(c.works) ? c.works.length : 0;
 
       div.innerHTML = `
@@ -83,7 +81,7 @@ function render(){
         <p class="bio">${c.bio || ""}</p>
         <div class="row">
           <span class="chip">Highlights: ${worksCount}</span>
-          ${hasVerifiedScores(c) ? `<span class="chip">Verified score links</span>` : ``}
+          ${hasVerifiedScores(c) ? `<span class="chip">Verified score/work links</span>` : ``}
           ${c.works_list ? `<a class="chip" href="${c.works_list}" target="_blank" rel="noopener">Complete works list ↗</a>` : ``}
         </div>
       `;
@@ -104,7 +102,7 @@ function render(){
       } else {
         const p=document.createElement("p");
         p.className="small";
-        p.textContent="No verified solo-piano highlights stored yet. Use “Complete works list” to locate solo piano items.";
+        p.textContent="No verified solo-piano highlights stored yet. Use “Complete works list” to locate solo piano items (and add highlights once score availability is confirmed).";
         div.appendChild(p);
       }
 
@@ -120,19 +118,16 @@ function init(){
     if(errEl) errEl.textContent = "Data error: COMPOSERS is missing. Check that data.js is loading.";
     return;
   }
-
   const countries = Array.from(new Set(COMPOSERS.map(c=>c.country))).sort((a,b)=>norm(a)<norm(b)?-1:1);
   const sel = safeGet("country");
   for(const c of countries){
     const opt=document.createElement("option"); opt.value=c; opt.textContent=c; sel.appendChild(opt);
   }
-
   ["q","country","ties","onlyWithScores"].forEach(id=>{
     const el=safeGet(id);
     el.addEventListener("input", render);
     el.addEventListener("change", render);
   });
-
   render();
 }
 document.addEventListener("DOMContentLoaded", init);

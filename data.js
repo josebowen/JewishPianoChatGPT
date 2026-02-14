@@ -1,4 +1,4 @@
-/* Auto-generated dataset: Solo piano only */
+/* Auto-generated dataset: Jewish ties + solo piano only (born before 1930). */
 const COMPOSERS = [
   {
     "country": "Austria",
@@ -6,18 +6,21 @@ const COMPOSERS = [
     "first": "Ignaz",
     "born": 1846,
     "died": 1907,
-    "bio": "Austrian pianist-composer of Jewish heritage; active in Vienna; associated with Brahms circle.",
+    "bio": "Austrian pianist-composer of Jewish heritage; active in Vienna; associated with Brahms’s circle.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Br%C3%BCll,_Ignaz",
-    "works": [
-      {
-        "title": "3 Piano Pieces, Op.11",
-        "title_en": "3 Piano Pieces",
-        "key": "various",
-        "duration": "10–15 min",
-        "url": "https://imslp.org/wiki/3_Piano_Pieces%2C_Op.11_%28Br%C3%BCll%2C_Ignaz%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "Austria",
+    "last": "Grünfeld",
+    "first": "Alfred",
+    "born": 1852,
+    "died": 1924,
+    "bio": "Austro-Hungarian pianist-composer of Jewish heritage, famous for salon and virtuoso piano pieces (Vienna).",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Gr%C3%BCnfeld,_Alfred",
+    "works": []
   },
   {
     "country": "Austria",
@@ -25,32 +28,65 @@ const COMPOSERS = [
     "first": "Arnold",
     "born": 1874,
     "died": 1951,
-    "bio": "Austrian composer of Jewish heritage; key modernist; later developed twelve-tone method.",
+    "bio": "Austrian composer of Jewish heritage; modernist associated with atonality and twelve-tone technique.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Schoenberg,_Arnold",
     "works": [
       {
         "title": "3 Klavierstücke, Op.11",
         "title_en": "3 Piano Pieces",
-        "key": "atonal",
         "duration": "10–15 min",
+        "key": "atonal",
         "url": "https://imslp.org/wiki/3_Klavierst%C3%BCcke%2C_Op.11_%28Schoenberg%2C_Arnold%29"
       },
       {
         "title": "5 Klavierstücke, Op.23",
         "title_en": "5 Piano Pieces",
-        "key": "atonal",
         "duration": "10–12 min",
+        "key": "atonal",
         "url": "https://imslp.org/wiki/5_Klavierst%C3%BCcke%2C_Op.23_%28Schoenberg%2C_Arnold%29"
       },
       {
         "title": "Klavierstück, Op.33a",
         "title_en": "Piano Piece",
-        "key": "atonal",
         "duration": "2–3 min",
+        "key": "atonal",
         "url": "https://imslp.org/wiki/Klavierst%C3%BCck%2C_Op.33a_%28Schoenberg%2C_Arnold%29"
       }
     ]
+  },
+  {
+    "country": "Austria",
+    "last": "Tausig",
+    "first": "Carl",
+    "born": 1841,
+    "died": 1871,
+    "bio": "Virtuoso pianist-composer of Jewish heritage; born in Warsaw; major Liszt pupil; wrote demanding piano works.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Tausig,_Carl",
+    "works": []
+  },
+  {
+    "country": "Czech Republic",
+    "last": "Haas",
+    "first": "Pavel",
+    "born": 1899,
+    "died": 1944,
+    "bio": "Czech composer of Jewish heritage; suppressed under Nazism; murdered in Auschwitz.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Haas,_Pavel",
+    "works": []
+  },
+  {
+    "country": "Czech Republic",
+    "last": "Klein",
+    "first": "Gideon",
+    "born": 1919,
+    "died": 1945,
+    "bio": "Czech composer and pianist of Jewish heritage; composed in Theresienstadt; murdered in WWII.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Klein,_Gideon",
+    "works": []
   },
   {
     "country": "Czech Republic",
@@ -65,15 +101,15 @@ const COMPOSERS = [
       {
         "title": "Piano Sonata, Op.49",
         "title_en": "Piano Sonata",
-        "key": "E major",
         "duration": "20–25 min",
+        "key": "E major",
         "url": "https://imslp.org/wiki/Piano_Sonata%2C_Op.49_%28Moscheles%2C_Ignaz%29"
       },
       {
         "title": "Characteristic Studies, Op.70",
         "title_en": "Characteristic Studies",
-        "key": "various",
         "duration": "15–20 min",
+        "key": "various",
         "url": "https://imslp.org/wiki/Characteristic_Studies%2C_Op.70_%28Moscheles%2C_Ignaz%29"
       }
     ]
@@ -87,15 +123,7 @@ const COMPOSERS = [
     "bio": "Czech composer of Jewish heritage; blended modernism and jazz; murdered during the Holocaust.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Schulhoff,_Erwin",
-    "works": [
-      {
-        "title": "Suite dansante en Jazz, WV 98",
-        "title_en": "Dance Suite in Jazz",
-        "key": "various",
-        "duration": "~15 min",
-        "url": "https://imslp.org/wiki/Suite_dansante_en_Jazz%2C_WV_98_%28Schulhoff%2C_Erwin%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Czech Republic",
@@ -106,22 +134,7 @@ const COMPOSERS = [
     "bio": "Austrian-Czech composer of Jewish heritage; composed in Theresienstadt; murdered at Auschwitz.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Ullmann,_Viktor",
-    "works": [
-      {
-        "title": "Piano Sonata No.1, Op.10",
-        "title_en": "Piano Sonata No. 1",
-        "key": "",
-        "duration": "15–20 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_No.1%2C_Op.10_%28Ullmann%2C_Viktor%29"
-      },
-      {
-        "title": "Piano Sonata No.2, Op.19",
-        "title_en": "Piano Sonata No. 2",
-        "key": "",
-        "duration": "18–22 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_No.2%2C_Op.19_%28Ullmann%2C_Viktor%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Denmark",
@@ -136,8 +149,8 @@ const COMPOSERS = [
       {
         "title": "Piano Sonata, Op.26",
         "title_en": "Piano Sonata",
-        "key": "G minor",
         "duration": "20–25 min",
+        "key": "G minor",
         "url": "https://imslp.org/wiki/Piano_Sonata%2C_Op.26_%28Bendix%2C_Victor%29"
       }
     ]
@@ -151,22 +164,7 @@ const COMPOSERS = [
     "bio": "French virtuoso pianist-composer of Jewish heritage; major figure in Romantic solo piano.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Alkan,_Charles-Valentin",
-    "works": [
-      {
-        "title": "Grande sonate 'Les quatre âges', Op.33",
-        "title_en": "Grand Sonata 'The Four Ages'",
-        "key": "D major",
-        "duration": "40–45 min",
-        "url": "https://imslp.org/wiki/Grande_sonate_%27Les_quatre_%C3%A2ges%27%2C_Op.33_%28Alkan%2C_Charles-Valentin%29"
-      },
-      {
-        "title": "Le festin d'Ésope, Op.39 No.12",
-        "title_en": "The Feast of Aesop",
-        "key": "E minor",
-        "duration": "8–10 min",
-        "url": "https://imslp.org/wiki/Le_festin_d%27%C3%89sope%2C_Op.39_No.12_%28Alkan%2C_Charles-Valentin%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "France",
@@ -174,25 +172,69 @@ const COMPOSERS = [
     "first": "Paul",
     "born": 1865,
     "died": 1935,
-    "bio": "French composer of Jewish heritage; wrote a major solo piano sonata and Rameau variations.",
+    "bio": "French composer of Jewish heritage; wrote a major solo piano sonata and the Rameau variations.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Dukas,_Paul",
     "works": [
       {
         "title": "Piano Sonata",
         "title_en": "Piano Sonata",
-        "key": "E♭ minor",
         "duration": "40–50 min",
+        "key": "E♭ minor",
         "url": "https://imslp.org/wiki/Piano_Sonata_%28Dukas%2C_Paul%29"
       },
       {
         "title": "Variations, Interlude et Finale sur un thème de Rameau",
         "title_en": "Variations, Interlude and Finale on a Theme of Rameau",
-        "key": "(theme in D minor)",
         "duration": "15–20 min",
+        "key": "(theme in D minor)",
         "url": "https://imslp.org/wiki/Variations%2C_interlude_et_finale_sur_un_th%C3%A8me_de_Rameau_%28Dukas%2C_Paul%29"
       }
     ]
+  },
+  {
+    "country": "France",
+    "last": "Erlanger",
+    "first": "Camille",
+    "born": 1863,
+    "died": 1919,
+    "bio": "French composer of Jewish heritage; wrote stage works and some piano music.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Erlanger,_Camille",
+    "works": []
+  },
+  {
+    "country": "France",
+    "last": "Godard",
+    "first": "Benjamin",
+    "born": 1849,
+    "died": 1895,
+    "bio": "French composer of Jewish heritage; wrote many salon and concert works including solo piano pieces.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Godard,_Benjamin",
+    "works": []
+  },
+  {
+    "country": "France",
+    "last": "Hahn",
+    "first": "Reynaldo",
+    "born": 1874,
+    "died": 1947,
+    "bio": "Composer often described as of Jewish heritage (family background) and active in France; wrote some piano pieces.",
+    "jewish_ties": "Jewish heritage (verify per biographical scholarship as needed)",
+    "works_list": "https://imslp.org/wiki/Category:Hahn,_Reynaldo",
+    "works": []
+  },
+  {
+    "country": "France",
+    "last": "Halévy",
+    "first": "Fromental",
+    "born": 1799,
+    "died": 1862,
+    "bio": "French composer of Jewish heritage, best known for opera; also produced some keyboard pieces and arrangements.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Hal%C3%A9vy,_Fromental",
+    "works": []
   },
   {
     "country": "France",
@@ -200,25 +242,32 @@ const COMPOSERS = [
     "first": "Darius",
     "born": 1892,
     "died": 1974,
-    "bio": "French composer of Jewish heritage; member of Les Six; substantial solo piano output.",
+    "bio": "French composer of Jewish heritage; member of Les Six; wrote extensively for solo piano.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Milhaud,_Darius",
-    "works": [
-      {
-        "title": "Piano Sonata No.1, Op.33",
-        "title_en": "Piano Sonata No.1",
-        "key": "C major",
-        "duration": "~18 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_No.1%2C_Op.33_%28Milhaud%2C_Darius%29"
-      },
-      {
-        "title": "Suite, Op.8",
-        "title_en": "Suite",
-        "key": "various",
-        "duration": "~25 min",
-        "url": "https://imslp.org/wiki/Suite%2C_Op.8_%28Milhaud%2C_Darius%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "France",
+    "last": "Offenbach",
+    "first": "Jacques",
+    "born": 1819,
+    "died": 1880,
+    "bio": "Composer of Jewish heritage (born in Cologne, career in France); famous for operetta; some piano music/arrangements.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Offenbach,_Jacques",
+    "works": []
+  },
+  {
+    "country": "France",
+    "last": "Waldteufel",
+    "first": "Émile",
+    "born": 1837,
+    "died": 1915,
+    "bio": "French composer of Jewish heritage, renowned for waltzes; many exist in solo piano editions/arrangements.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Waldteufel,_%C3%89mile",
+    "works": []
   },
   {
     "country": "Germany",
@@ -226,18 +275,10 @@ const COMPOSERS = [
     "first": "Friedrich",
     "born": 1839,
     "died": 1916,
-    "bio": "German composer of Jewish heritage; wrote a solo piano sonata and many character pieces.",
+    "bio": "German composer of Jewish heritage; wrote a piano sonata and many solo piano pieces.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Gernsheim,_Friedrich",
-    "works": [
-      {
-        "title": "Piano Sonata No.1, Op.9",
-        "title_en": "Piano Sonata No.1",
-        "key": "D minor",
-        "duration": "20–25 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_No.1%2C_Op.9_%28Gernsheim%2C_Friedrich%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Germany",
@@ -245,18 +286,10 @@ const COMPOSERS = [
     "first": "Fanny",
     "born": 1805,
     "died": 1847,
-    "bio": "German composer-pianist of Jewish heritage (born Mendelssohn); significant solo piano works.",
+    "bio": "German composer-pianist of Jewish heritage (born Mendelssohn); significant solo piano output.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Hensel,_Fanny",
-    "works": [
-      {
-        "title": "Piano Sonata in C minor, H.128",
-        "title_en": "Piano Sonata",
-        "key": "C minor",
-        "duration": "15–20 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_in_C_minor%2C_H.128_%28Hensel%2C_Fanny%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Germany",
@@ -264,18 +297,10 @@ const COMPOSERS = [
     "first": "Ferdinand",
     "born": 1811,
     "died": 1885,
-    "bio": "German composer-conductor of Jewish heritage; wrote solo piano sonatas and character pieces.",
+    "bio": "German composer-conductor of Jewish heritage; wrote piano sonatas and character pieces.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Hiller,_Ferdinand",
-    "works": [
-      {
-        "title": "Piano Sonata No.1, Op.47",
-        "title_en": "Piano Sonata No.1",
-        "key": "C major",
-        "duration": "15–20 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_No.1%2C_Op.47_%28Hiller%2C_Ferdinand%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Germany",
@@ -283,18 +308,32 @@ const COMPOSERS = [
     "first": "Salomon",
     "born": 1831,
     "died": 1902,
-    "bio": "German composer-theorist of Jewish heritage; Leipzig professor; wrote many solo piano studies and pieces.",
+    "bio": "German composer-theorist of Jewish heritage; Leipzig professor; wrote many solo piano works and studies.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Jadassohn,_Salomon",
-    "works": [
-      {
-        "title": "Capriccio giocoso, Op.8",
-        "title_en": "Capriccio giocoso",
-        "key": "",
-        "duration": "4–6 min",
-        "url": "https://imslp.org/wiki/Capriccio_giocoso%2C_Op.8_%28Jadassohn%2C_Salomon%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "Germany",
+    "last": "Kahn",
+    "first": "Robert",
+    "born": 1865,
+    "died": 1951,
+    "bio": "German composer of Jewish heritage; chamber and piano music; suppressed under Nazism.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Kahn,_Robert",
+    "works": []
+  },
+  {
+    "country": "Germany",
+    "last": "Korngold",
+    "first": "Erich Wolfgang",
+    "born": 1897,
+    "died": 1957,
+    "bio": "Austrian-born composer of Jewish heritage; suppressed under Nazism; some solo piano works exist.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Korngold,_Erich_Wolfgang",
+    "works": []
   },
   {
     "country": "Germany",
@@ -305,51 +344,28 @@ const COMPOSERS = [
     "bio": "German Romantic composer of Jewish heritage (family converted); extensive solo piano repertoire.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Mendelssohn,_Felix",
-    "works": [
-      {
-        "title": "Rondo capriccioso, Op.14",
-        "title_en": "Rondo capriccioso",
-        "key": "E major",
-        "duration": "6–7 min",
-        "url": "https://imslp.org/wiki/Rondo_capriccioso%2C_Op.14_%28Mendelssohn%2C_Felix%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Germany",
-    "last": "Moszkowski",
-    "first": "Moritz",
-    "born": 1854,
-    "died": 1925,
-    "bio": "German-Polish pianist-composer often described as of Jewish heritage; renowned for virtuosic piano writing.",
-    "jewish_ties": "Jewish heritage (verify in composer-specific scholarship as needed)",
-    "works_list": "https://imslp.org/wiki/Category:Moszkowski,_Moritz",
-    "works": [
-      {
-        "title": "Spanish Serenade, Op.23",
-        "title_en": "Spanish Serenade",
-        "key": "",
-        "duration": "3–4 min",
-        "url": "https://imslp.org/wiki/Spanish_Serenade%2C_Op.23_%28Moszkowski%2C_Moritz%29"
-      },
-      {
-        "title": "Caprice espagnol, Op.37",
-        "title_en": "Spanish Caprice",
-        "key": "",
-        "duration": "5–7 min",
-        "url": "https://imslp.org/wiki/Caprice_espagnol%2C_Op.37_%28Moszkowski%2C_Moritz%29"
-      }
-    ]
-  },
-  {
-    "country": "Germany",
-    "last": "Rosenhain",
-    "first": "Jacob",
-    "born": 1813,
-    "died": 1894,
-    "bio": "German Jewish pianist-composer; active in Paris; wrote solo piano works (many salon and concert pieces).",
+    "last": "Schreker",
+    "first": "Franz",
+    "born": 1878,
+    "died": 1934,
+    "bio": "Austrian-born composer of Jewish heritage; suppressed under Nazism; wrote some solo piano music.",
     "jewish_ties": "Jewish heritage",
-    "works_list": "https://imslp.org/wiki/Category:Rosenhain,_Jacob",
+    "works_list": "https://imslp.org/wiki/Category:Schreker,_Franz",
+    "works": []
+  },
+  {
+    "country": "Germany",
+    "last": "Weill",
+    "first": "Kurt",
+    "born": 1900,
+    "died": 1950,
+    "bio": "German composer of Jewish heritage; emigrated under Nazism; some piano works and arrangements exist.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Weill,_Kurt",
     "works": []
   },
   {
@@ -358,9 +374,31 @@ const COMPOSERS = [
     "first": "Carl",
     "born": 1830,
     "died": 1915,
-    "bio": "Hungarian-born composer of Jewish heritage; wrote solo piano music as well as orchestral and operatic works.",
+    "bio": "Hungarian-born composer of Jewish heritage; wrote solo piano music among his wider output.",
     "jewish_ties": "Jewish heritage",
-    "works_list": "https://imslp.org/wiki/List_of_works_by_Carl_Goldmark",
+    "works_list": "https://imslp.org/wiki/Category:Goldmark,_Carl",
+    "works": []
+  },
+  {
+    "country": "Hungary",
+    "last": "Rozsavolgyi",
+    "first": "Mark",
+    "born": 1789,
+    "died": 1848,
+    "bio": "Hungarian composer/publisher of Jewish heritage (often associated with early Hungarian dance music); piano works exist.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Rozsavolgyi,_Mark",
+    "works": []
+  },
+  {
+    "country": "Hungary",
+    "last": "Weiner",
+    "first": "Leó",
+    "born": 1885,
+    "died": 1960,
+    "bio": "Hungarian composer of Jewish heritage; wrote pedagogical and concert works including piano pieces.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Weiner,_Le%C3%B3",
     "works": []
   },
   {
@@ -369,18 +407,21 @@ const COMPOSERS = [
     "first": "Mario",
     "born": 1895,
     "died": 1968,
-    "bio": "Italian composer of Jewish heritage; emigrated due to fascist racial laws; substantial solo piano output.",
+    "bio": "Italian composer of Jewish heritage; emigrated due to fascist racial laws; wrote substantial solo piano music.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Castelnuovo-Tedesco,_Mario",
-    "works": [
-      {
-        "title": "Cipressi, Op.17",
-        "title_en": "Cypresses",
-        "key": "",
-        "duration": "8–17 min",
-        "url": "https://imslp.org/wiki/Cipressi%2C_Op.17_%28Castelnuovo-Tedesco%2C_Mario%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "Netherlands",
+    "last": "Bosmans",
+    "first": "Henriëtte",
+    "born": 1895,
+    "died": 1952,
+    "bio": "Dutch composer of Jewish heritage (maternal line); wrote piano works and chamber music; complex publication history.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Bosmans,_Henri%C3%ABtte",
+    "works": []
   },
   {
     "country": "Poland",
@@ -391,15 +432,7 @@ const COMPOSERS = [
     "bio": "Polish pianist-composer of Jewish heritage; wrote numerous solo piano dances and miniatures.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Friedman,_Ignaz",
-    "works": [
-      {
-        "title": "4 Mazurkas, Op.8",
-        "title_en": "4 Mazurkas",
-        "key": "various",
-        "duration": "10–15 min",
-        "url": "https://imslp.org/wiki/4_Mazurkas%2C_Op.8_%28Friedman%2C_Ignaz%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "Poland",
@@ -410,15 +443,89 @@ const COMPOSERS = [
     "bio": "Polish-born pianist-composer of Jewish heritage; known for highly complex solo piano works and transcriptions.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Godowsky,_Leopold",
+    "works": []
+  },
+  {
+    "country": "Poland",
+    "last": "Hofmann",
+    "first": "Józef",
+    "born": 1876,
+    "died": 1957,
+    "bio": "Polish pianist of Jewish heritage; also composed short solo piano works.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Hofmann,_J%C3%B3zef",
+    "works": []
+  },
+  {
+    "country": "Poland",
+    "last": "Koffler",
+    "first": "Józef",
+    "born": 1896,
+    "died": 1944,
+    "bio": "Polish composer of Jewish heritage; early adopter of twelve-tone techniques; murdered in WWII.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Koffler,_J%C3%B3zef",
     "works": [
       {
-        "title": "Java Suite",
-        "title_en": "Java Suite",
-        "key": "various",
-        "duration": "40–50 min",
-        "url": "https://imslp.org/wiki/Java_Suite_%28Godowsky%2C_Leopold%29"
+        "title": "Variations sur une valse de Johann Strauss, Op.23",
+        "title_en": "Variations on a Waltz by Johann Strauss",
+        "duration": "",
+        "key": "",
+        "url": "https://imslp.org/wiki/Variations_sur_une_valse_de_Johann_Strauss%2C_Op.23_%28Koffler%2C_J%C3%B3zef%29"
       }
     ]
+  },
+  {
+    "country": "Poland",
+    "last": "Poldowski",
+    "first": "(Irène Régine Wieniawska)",
+    "born": 1879,
+    "died": 1932,
+    "bio": "Belgian-born composer of Jewish heritage (Wieniawski family); known for songs; some piano music exists.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Poldowski",
+    "works": []
+  },
+  {
+    "country": "Poland",
+    "last": "Tansman",
+    "first": "Alexandre",
+    "born": 1897,
+    "died": 1986,
+    "bio": "Polish-born composer of Jewish heritage; later based in France/US; solo piano works exist on IMSLP (often PD-US only).",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Tansman,_Alexandre",
+    "works": [
+      {
+        "title": "Mazurkas",
+        "title_en": "Mazurkas",
+        "duration": "",
+        "key": "various",
+        "url": "https://imslp.org/wiki/Mazurkas_%28Tansman%2C_Alexandre%29"
+      }
+    ]
+  },
+  {
+    "country": "Poland",
+    "last": "Wertheim",
+    "first": "Juliusz",
+    "born": 1880,
+    "died": 1928,
+    "bio": "Polish composer/pianist of Jewish heritage; wrote piano miniatures and songs.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Wertheim,_Juliusz",
+    "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Engel",
+    "first": "Joel",
+    "born": 1868,
+    "died": 1927,
+    "bio": "Russian composer and folklorist of Jewish heritage; associated with the St Petersburg Society for Jewish Folk Music; some piano items may appear in collections/arrangements.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category%3AEngel%2C_Joel",
+    "works": []
   },
   {
     "country": "Russia",
@@ -426,10 +533,85 @@ const COMPOSERS = [
     "first": "Samuil",
     "born": 1890,
     "died": 1962,
-    "bio": "Russian Jewish pianist-composer; wrote an important cycle of piano sonatas.",
+    "bio": "Russian composer-pianist of Jewish heritage; wrote a major cycle of solo piano sonatas.",
     "jewish_ties": "Jewish heritage",
-    "works_list": "https://imslp.org/wiki/Category:Feinberg,_Samuil",
+    "works_list": "https://imslp.org/wiki/Category%3AFeinberg%2C_Samuil",
+    "works": [
+      {
+        "title": "Piano Sonata No.1, Op.1",
+        "title_en": "Piano Sonata No.1",
+        "duration": "",
+        "key": "",
+        "url": "https://imslp.org/wiki/Piano_Sonata_No.1%2C_Op.1_%28Feinberg%2C_Samuil%29"
+      },
+      {
+        "title": "Piano Sonata No.2, Op.2",
+        "title_en": "Piano Sonata No.2",
+        "duration": "",
+        "key": "",
+        "url": "https://imslp.org/wiki/Piano_Sonata_No.2%2C_Op.2_%28Feinberg%2C_Samuil%29"
+      }
+    ]
+  },
+  {
+    "country": "Russia",
+    "last": "Gnesin",
+    "first": "Mikhail",
+    "born": 1883,
+    "died": 1957,
+    "bio": "Russian composer of Jewish heritage; associated with Jewish folk-music initiatives; wrote piano music among other genres.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category%3AGnesin%2C_Mikhail",
     "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Krein",
+    "first": "Aleksandr",
+    "born": 1883,
+    "died": 1951,
+    "bio": "Russian composer of Jewish heritage; linked to Jewish musical circles; wrote piano music among a large output.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category%3AKrein%2C_Aleksandr",
+    "works": [
+      {
+        "title": "Elegy, Op.16",
+        "title_en": "Elegy",
+        "duration": "",
+        "key": "",
+        "url": "https://imslp.org/wiki/Elegy%2C_Op.16_%28Krein%2C_Aleksandr%29"
+      }
+    ]
+  },
+  {
+    "country": "Russia",
+    "last": "Lourié",
+    "first": "Arthur",
+    "born": 1892,
+    "died": 1966,
+    "bio": "Russian-born composer of Jewish heritage; avant-garde; wrote piano music and art songs.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Louri%C3%A9,_Arthur",
+    "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Maykapar",
+    "first": "Samuil",
+    "born": 1867,
+    "died": 1938,
+    "bio": "Russian composer-pianist of Jewish heritage; prolific solo piano pedagogy and character pieces.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category%3AMaykapar%2C_Samuil",
+    "works": [
+      {
+        "title": "Grande Sonatine, Op.22",
+        "title_en": "Grand Sonatina",
+        "duration": "10–15 min",
+        "key": "",
+        "url": "https://imslp.org/wiki/Grande_Sonatine%2C_Op.22_%28Maykapar%2C_Samuil%29"
+      }
+    ]
   },
   {
     "country": "Russia",
@@ -437,18 +619,43 @@ const COMPOSERS = [
     "first": "Anton",
     "born": 1829,
     "died": 1894,
-    "bio": "Russian pianist-composer of Jewish heritage (born to Jewish parents, later baptized); founder of St. Petersburg Conservatory.",
+    "bio": "Russian pianist-composer of Jewish heritage (born to Jewish parents; later baptized); major figure in 19th-century piano culture.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Rubinstein,_Anton",
-    "works": [
-      {
-        "title": "Melody in F, Op.3 No.1",
-        "title_en": "Melody",
-        "key": "F major",
-        "duration": "3–4 min",
-        "url": "https://imslp.org/wiki/Melody_in_F%2C_Op.3_No.1_%28Rubinstein%2C_Anton%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Saminsky",
+    "first": "Lazare",
+    "born": 1882,
+    "died": 1959,
+    "bio": "Russian-American composer of Jewish heritage; wrote songs and some piano pieces (verify solo piano items via works list).",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Saminsky,_Lazare",
+    "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Veprik",
+    "first": "Aleksandr",
+    "born": 1899,
+    "died": 1958,
+    "bio": "Soviet composer of Jewish heritage associated with Jewish-themed works; wrote some piano music.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Veprik,_Aleksandr",
+    "works": []
+  },
+  {
+    "country": "Russia",
+    "last": "Zeitlin",
+    "first": "Leo",
+    "born": 1884,
+    "died": 1930,
+    "bio": "Composer/violinist of Jewish heritage linked to St Petersburg Jewish musical circles; may have piano-related works/arrangements.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Zeitlin,_Leo",
+    "works": []
   },
   {
     "country": "Sweden",
@@ -463,8 +670,8 @@ const COMPOSERS = [
       {
         "title": "Saknad",
         "title_en": "Regret",
-        "key": "",
         "duration": "3–5 min",
+        "key": "",
         "url": "https://levandemusikarv.se/downloadMedia.php?m=1026&f=Akerberg_Erik-Saknad-(pno)-(SMH-ed)-(SMH-M1026).pdf"
       }
     ]
@@ -478,15 +685,7 @@ const COMPOSERS = [
     "bio": "Swiss-American composer of Jewish heritage; wrote several notable solo piano collections.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Bloch,_Ernest",
-    "works": [
-      {
-        "title": "Nirvana",
-        "title_en": "Nirvana",
-        "key": "",
-        "duration": "4–6 min",
-        "url": "https://imslp.org/wiki/Nirvana_%28Bloch%2C_Ernest%29"
-      }
-    ]
+    "works": []
   },
   {
     "country": "United Kingdom",
@@ -497,14 +696,61 @@ const COMPOSERS = [
     "bio": "English composer of Jewish heritage; wrote stage works and instrumental music including solo piano.",
     "jewish_ties": "Jewish heritage",
     "works_list": "https://imslp.org/wiki/Category:Barnett,_John",
-    "works": [
-      {
-        "title": "Piano Sonata in G minor, Op.3",
-        "title_en": "Piano Sonata",
-        "key": "G minor",
-        "duration": "15–20 min",
-        "url": "https://imslp.org/wiki/Piano_Sonata_in_G_minor%2C_Op.3_%28Barnett%2C_John%29"
-      }
-    ]
+    "works": []
+  },
+  {
+    "country": "United Kingdom",
+    "last": "Finzi",
+    "first": "Gerald",
+    "born": 1901,
+    "died": 1956,
+    "bio": "English composer of Jewish heritage; wrote a small number of piano works and much vocal music.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Finzi,_Gerald",
+    "works": []
+  },
+  {
+    "country": "United Kingdom",
+    "last": "Salaman",
+    "first": "Charles Kensington",
+    "born": 1814,
+    "died": 1901,
+    "bio": "English composer and pianist of Jewish heritage; wrote salon pieces and songs; some solo piano music exists.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Salaman,_Charles_Kensington",
+    "works": []
+  },
+  {
+    "country": "United States",
+    "last": "Gruenberg",
+    "first": "Louis",
+    "born": 1884,
+    "died": 1964,
+    "bio": "American composer of Jewish heritage; wrote piano pieces among orchestral/chamber works.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Gruenberg,_Louis",
+    "works": []
+  },
+  {
+    "country": "United States",
+    "last": "Ornstein",
+    "first": "Leo",
+    "born": 1893,
+    "died": 2002,
+    "bio": "Ukrainian-born American composer-pianist of Jewish heritage; significant solo piano modernism.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Ornstein,_Leo",
+    "works": []
+  },
+  {
+    "country": "United States",
+    "last": "Volpe",
+    "first": "Arnold",
+    "born": 1869,
+    "died": 1940,
+    "bio": "American composer of Jewish heritage; wrote piano miniatures and pedagogical works.",
+    "jewish_ties": "Jewish heritage",
+    "works_list": "https://imslp.org/wiki/Category:Volpe,_Arnold",
+    "works": []
   }
 ];
